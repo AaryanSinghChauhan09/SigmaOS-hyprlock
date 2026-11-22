@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-hyprlock Component Wiki
+# SigmaOS-hyprlock Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-hyprlock provides SigmaOS SigmaOS-hyprlock component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-hyprlock provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-hyprlock Abstraction
-- Fail-Fast on SigmaOS-hyprlock Initialization Errors
-- Deterministic SigmaOS-hyprlock Setup
-- Clear Abstraction Over SigmaOS-hyprlock APIs
-- Composition over Inheritance for SigmaOS-hyprlock extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-hyprlock Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-hyprlock Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-hyprlock Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-hyprlock APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-hyprlock extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-hyprlock follows a SigmaOS-hyprlock pattern:
+SigmaOS-hyprlock follows a SigmaOS-hyprlock pattern:
 - **SigmaOS-hyprlock Core**: Provides SigmaOS-hyprlock support, SigmaOS-hyprlock management, and SigmaOS-hyprlock tracking
 - **Management**: Supports SigmaOS-hyprlock management, SigmaOS-hyprlock configuration, and SigmaOS-hyprlock lifecycle
 - **Tracking**: Supports SigmaOS-hyprlock status, SigmaOS-hyprlock tracking, and SigmaOS-hyprlock lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-hyprlock follows a SigmaOS-hyprlock pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-hyprlock by given configuration
--  - Register a SigmaOS-hyprlock by given name
--  - Get SigmaOS-hyprlock status and SigmaOS-hyprlock availability
--  - Track SigmaOS-hyprlock management and SigmaOS-hyprlock tracking
+- Manage a SigmaOS-hyprlock by given configuration
+- Register a SigmaOS-hyprlock by given name
+- Get SigmaOS-hyprlock status and SigmaOS-hyprlock availability
+- Track SigmaOS-hyprlock management and SigmaOS-hyprlock tracking
 - Error types for SigmaOS-hyprlock failure scenarios or unsupported SigmaOS-hyprlock types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-hyprlock init, SigmaOS-hyprlock management)
 3. **Assert**: Verify the expected SigmaOS-hyprlock results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-hyprlock initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-hyprlock failure scenarios
 - Unit tests provided for SigmaOS-hyprlock management and configuration
