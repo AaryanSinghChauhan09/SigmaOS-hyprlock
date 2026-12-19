@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hyprlock-maintenance
-description: Maintain SigmaOS-hyprlock (system): SigmaOS SigmaOS-hyprlock component
+description: "Maintain SigmaOS-hyprlock (system): SigmaOS SigmaOS-hyprlock component"
 ---
 
 # SigmaOS-hyprlock Maintenance & Parity Skill
