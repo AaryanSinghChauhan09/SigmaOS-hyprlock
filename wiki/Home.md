@@ -1,6 +1,6 @@
 # SigmaOS-hyprlock
 
-SigmaOS SigmaOS-hyprlock component
+hyprlock — SigmaOS lock-screen config tool.
 
 ## Overview
 
