@@ -3,7 +3,7 @@ name = "SigmaOS-hyprlock"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-hyprlock component"
+description = "hyprlock — SigmaOS lock-screen config tool"
 upstream = []
 
 [contract]
