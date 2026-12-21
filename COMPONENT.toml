@@ -7,7 +7,7 @@ description = "hyprlock — SigmaOS lock-screen config tool"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hyprlock"]
 depends_on = []
 
 [maturity]
