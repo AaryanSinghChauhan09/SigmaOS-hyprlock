@@ -4,7 +4,7 @@ hyprlock — SigmaOS lock-screen config tool
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hyprlock`
 - **Maturity:** Implemented
 - **Language:** rust
 
