@@ -1,10 +1,10 @@
 # SigmaOS-hyprlock
 
-hyprlock — SigmaOS lock-screen config tool.
+SigmaOS lock-screen config tool.
 
 ## Overview
 
-`SigmaOS-hyprlock` — hyprlock — SigmaOS lock-screen config tool. It follows the fleet-wide
+`SigmaOS-hyprlock` — SigmaOS lock-screen config tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -1,6 +1,6 @@
 # SigmaOS-hyprlock
 
-- **Description:** hyprlock — SigmaOS lock-screen config tool
+- **Description:** SigmaOS lock-screen config tool
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~609 non-empty LOC
 - **Tests:** `tests/` present
